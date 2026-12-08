@@ -4,163 +4,279 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#FFF9F5">
-  <title>Aura Jatra — Project Manager & iOS Developer</title>
-  <meta name="description" content="Project Manager and iOS Developer portfolio of Aura Jatra Ratu Semendawai.">
+  <title>Aura Jatra — Project Manager &amp; iOS Developer</title>
+  <meta name="description" content="Aura Jatra Ratu Semendawai — Project Manager and iOS/macOS Developer based in Jakarta.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#top">Skip to content</a>
   <div class="scroll-progress" aria-hidden="true"></div>
 
   <header class="site-header">
     <a class="brand" href="#top" aria-label="Aura home">AURA<span>.</span></a>
-    <nav class="nav" aria-label="Primary navigation">
+    <nav class="nav" id="primary-nav" aria-label="Primary navigation">
       <a href="#about" data-section="about">About</a>
-      <a href="#work" data-section="work">Work</a>
+      <a href="#strengths" data-section="strengths">Specialization</a>
+      <a href="#work" data-section="work">Project Experience</a>
       <a href="#experience" data-section="experience">Experience</a>
       <a href="#contact" data-section="contact">Contact</a>
     </nav>
-    <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
-    <a class="header-cta" href="#contact">LET'S TALK <span>↗</span></a>
+    <div class="header-right">
+      <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span>
+      </button>
+    </div>
   </header>
 
   <main id="top">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-art" aria-hidden="true">
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="spark spark-one">✦</div>
-        <div class="spark spark-two">✦</div>
         <div class="shape shape-pink"></div>
         <div class="shape shape-lavender"></div>
         <div class="shape shape-yellow"></div>
       </div>
-      <div class="hero-kicker mono">PROJECT MANAGEMENT · TECHNICAL DEVELOPMENT BACKGROUND</div>
-      <h1 id="hero-title"><span>Understanding the</span><br><em>problem is where I start.</em></h1>
+
+      <div class="hero-kicker">
+        <span class="kicker-role">Project Manager</span>
+        <span class="kicker-sep" aria-hidden="true">·</span>
+        <span class="kicker-rotator" id="kicker-rotator">iOS &amp; macOS Developer</span>
+      </div>
+
+      <h1 id="hero-title">
+        <span>Good ideas</span>
+        <em>deserve to be built.</em>
+      </h1>
+
       <div class="hero-footer">
-        <p>I connect the dots between people, products, and technology. With a background in software development and experience coordinating digital product teams, I bring together product thinking and technical understanding to help teams move from a problem to a working solution.</p>
+        <div class="hero-intro">
+          <p>
+            I'm Aura Jatra, a Project Manager who also writes Swift. I work with product teams from early user research to App Store release, keeping scope clear and everyone moving in the same direction.
+          </p>
+          <div class="hero-actions">
+            <a class="hero-btn-primary" href="#work">Project Experience ↗</a>
+            <a class="hero-btn-secondary" href="#about">More about me</a>
+          </div>
+        </div>
+
         <div class="hero-stat">
           <strong>06</strong>
-          <span class="mono">Digital Product<br>Projects</span>
+          <span class="stat-label">Product<br>Projects</span>
         </div>
         <div class="hero-stat hero-stat-pink">
           <strong>03</strong>
-          <span class="mono">App Store<br>Releases</span>
+          <span class="stat-label">App Store<br>Releases</span>
         </div>
         <div class="hero-stat hero-stat-yellow">
           <strong>10+</strong>
-          <span class="mono">Pitches & Product<br>Presentations</span>
+          <span class="stat-label">Product<br>Pitches</span>
         </div>
       </div>
     </section>
 
-    <section class="about section" id="about">
+    <section class="about section" id="about" aria-labelledby="about-heading">
       <div class="section-heading reveal">
-        <h2>About me</h2>
+        <h2 id="about-heading">About</h2>
       </div>
+
       <div class="about-grid">
-        <label class="portrait-placeholder image-placeholder reveal" for="portrait-upload">
-          <input id="portrait-upload" type="file" accept="image/*">
-          <span class="placeholder-icon" aria-hidden="true">+</span>
-          <span class="placeholder-label mono">PORTRAIT PLACEHOLDER</span>
-          <img class="preview-image" alt="Portrait preview">
-        </label>
+        <figure class="portrait-frame reveal">
+          <img src="assets/about me.jpeg" alt="Aura Jatra portrait" width="768" height="1152" loading="eager">
+        </figure>
+
         <div class="about-copy reveal">
-          <p class="eyebrow mono">PRODUCT-MINDED DEVELOPER</p>
-          <h3>I understand the<br>product, the people,<br>and the work behind it.</h3>
-          <p>I'm a Computer Science student with a background in software development and hands-on experience building digital products through the Apple Developer Academy.</p>
-          <p>Throughout my journey, I've worked across different stages of product development, from understanding user problems and exploring ideas to coordinating tasks, collaborating with designers, reviewing implementations, and presenting solutions to stakeholders.</p>
-          <p>I enjoy more than just building features. I like understanding why a product needs to exist, helping teams figure out what needs to be done, and making sure everyone is moving in the same direction.</p>
-          <p>My development background also helps me connect product ideas with technical possibilities, allowing me to communicate with both technical and non-technical teams and turn ideas into practical solutions.</p>
-          <div class="about-location">Jakarta, Indonesia <span>·</span> Open to opportunities</div>
+          <p class="eyebrow">Project Manager · iOS &amp; macOS Developer</p>
+          <h3>I organize the work,<br>and I build the product too.</h3>
+          <p>
+            I'm a Computer Science student and Apple Developer Academy @UC graduate in Jakarta. My work sits between running projects and building apps with Swift and SwiftUI.
+          </p>
+          <p>
+            Across six product cycles, I worked in 5–6 person teams: interviewing users, breaking down tasks, reviewing builds against Figma, and pitching to mentors and stakeholders. Three of those apps shipped to the App Store, along with a macOS app I built for a client in Australia.
+          </p>
+          <p>
+            Knowing how the code works helps me set realistic timelines, spot risks early, and keep designers and engineers aligned without unnecessary friction.
+          </p>
+
+          <div class="about-location">Jakarta, Indonesia <span>·</span> Open to Project Management &amp; iOS Developer roles</div>
         </div>
       </div>
     </section>
 
-    <section class="work section" id="work">
+    <section class="strengths section" id="strengths" aria-labelledby="strengths-heading">
       <div class="section-heading reveal">
-        <h2>Things I've helped build.</h2>
-        <p class="mono">A collection of products I've helped shape, coordinate, and build — from early ideas to working applications.</p>
+        <div>
+          <h2 id="strengths-heading">Where I specialize</h2>
+          <p class="section-sub">How I work with teams and ship products.</p>
+        </div>
       </div>
+
+      <div class="strengths-grid reveal">
+        <article class="strength-card strength-pink">
+          <span class="strength-tag">Specialization</span>
+          <h3>Technical Project Management</h3>
+          <p>
+            I handle timelines, scope, and team coordination while understanding the Swift and SwiftUI code behind it. That helps me make practical calls and unblock engineers quickly.
+          </p>
+        </article>
+
+        <article class="strength-card strength-cream">
+          <span class="strength-tag">Mindset</span>
+          <h3>Start With the Real Problem</h3>
+          <p>
+            Before jumping into features, I figure out who the product is for and why it matters. I'd rather test a working build early than waste weeks over-planning on slides.
+          </p>
+        </article>
+
+        <article class="strength-card strength-lavender">
+          <span class="strength-tag">Interpersonal</span>
+          <h3>Direct, Supportive Leadership</h3>
+          <p>
+            People do their best work when expectations are clear. I run focused check-ins, listen closely, give honest feedback on design and code, and pitch my product decisions with confidence.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="work section" id="work" aria-labelledby="work-heading">
+      <div class="section-heading work-heading reveal">
+        <div>
+          <h2 id="work-heading">Project Experience</h2>
+          <p class="section-sub">Six apps and games I scoped, coordinated, and built.</p>
+        </div>
+        <div class="filter-group" role="group" aria-label="Filter projects by category">
+          <button class="filter-pill active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-pill" type="button" data-filter="ios" aria-pressed="false">iOS &amp; iPadOS</button>
+          <button class="filter-pill" type="button" data-filter="macos" aria-pressed="false">macOS</button>
+          <button class="filter-pill" type="button" data-filter="game" aria-pressed="false">Game</button>
+        </div>
+      </div>
+
       <div class="project-list" id="project-list"></div>
     </section>
 
-    <section class="process section" id="experience">
+    <section class="process section" id="experience" aria-labelledby="experience-heading">
       <div class="section-heading reveal">
-        <h2>Experience</h2>
+        <h2 id="experience-heading">Experience &amp; Education</h2>
       </div>
+
       <div class="experience-grid reveal">
         <article>
-          <div class="experience-meta mono"><span>Feb — Dec 2026</span><span>Jakarta, Indonesia</span></div>
+          <div class="experience-meta"><span>Feb — Dec 2026</span><span>Jakarta, Indonesia</span></div>
           <h3>Apple Developer Academy @UC</h3>
-          <p class="experience-role mono">iOS Developer · Product Development & Team Collaboration</p>
-          <p>Worked in multidisciplinary teams of 5–6 people to explore, develop, and present digital product ideas. Across six projects, I contributed to development while also coordinating tasks, aligning with designers and developers, reviewing implementations against designs, and helping the team stay on track.</p>
-          <p>Participated in product discussions, user research, testing, and more than 10 pitches and presentations to mentors, experts, and stakeholders. Three of the products I contributed to were released on the App Store.</p>
+          <p class="experience-role">Project Coordinator &amp; iOS Developer</p>
+          <p>
+            Coordinated tasks and wrote Swift across six multidisciplinary teams (5–6 people each). Managed sprint breakdowns, aligned designers and engineers, checked builds against specs, and pitched 10+ times to mentors and stakeholders. Shipped 3 apps to the App Store.
+          </p>
         </article>
+
         <article>
-          <div class="experience-meta mono"><span>Aug 2026</span><span>Remote</span></div>
-          <h3>Australia-based client via Upwork</h3>
-          <p class="experience-role mono">Freelance macOS Developer</p>
-          <p>Worked directly with an Australia-based client to develop a macOS application from product discussions to App Store submission. Beyond implementation, I participated in brainstorming, translated requirements into development tasks, discussed revisions, and communicated progress throughout the project.</p>
+          <div class="experience-meta"><span>Aug 2026</span><span>Remote</span></div>
+          <h3>Australia-based Client via Upwork</h3>
+          <p class="experience-role">Freelance macOS Developer</p>
+          <p>
+            Built and shipped a macOS app from initial scoping to App Store release. Turned client requirements into clear milestones, handled revisions directly with the client, and delivered on schedule.
+          </p>
         </article>
       </div>
+
       <div class="education-grid reveal">
         <article>
-          <span class="mono">Education · 2026 — 2028</span>
+          <span class="edu-meta">Education · 2026 — 2028</span>
           <h3>Binus University</h3>
-          <p>Bachelor's Degree in Computer Science · Jakarta, Indonesia · Currently pursuing a Bachelor's degree while building on my previous academic background in computer engineering.</p>
+          <p>Bachelor's in Computer Science · Jakarta, Indonesia. Building deeper foundations in software engineering and product systems.</p>
         </article>
         <article>
-          <span class="mono">Education · 2022 — 2025</span>
+          <span class="edu-meta">Education · 2022 — 2025</span>
           <h3>Politeknik Negeri Sriwijaya</h3>
-          <p>Associate's Degree in Computer Engineering · GPA 3.60 / 4.00 · Developed a foundation in programming, software development, computer systems, and technical problem-solving.</p>
+          <p>Associate's in Computer Engineering · GPA 3.60 / 4.00. Core programming, computer systems, and technical problem-solving.</p>
         </article>
         <article>
-          <span class="mono">Exchange · 2024</span>
+          <span class="edu-meta">Exchange · 2024</span>
           <h3>Swinburne University</h3>
-          <p>IISMA 2024 Awardee · Information Technology · Melbourne, Australia · July – December 2024 · Fully funded international academic exchange program.</p>
+          <p>IISMA 2024 Awardee · Information Technology · Melbourne, Australia. Fully funded international academic exchange.</p>
         </article>
       </div>
     </section>
 
-    <section class="toolkit section">
+    <section class="toolkit section" id="skills" aria-labelledby="skills-heading">
       <div class="section-heading reveal">
-        <h2>Skills</h2>
+        <h2 id="skills-heading">Skills</h2>
       </div>
+
       <div class="toolkit-grid reveal">
-        <div><span class="mono">Product & Project</span><p>Project Coordination · Task Prioritization · Requirements Gathering · Product Thinking · User Research · Cross-functional Collaboration · Stakeholder Communication · Presentation & Documentation</p></div>
-        <div><span class="mono">Technical</span><p>Swift & SwiftUI · iOS & macOS Development · Firebase · Kotlin · HTML & CSS · ARKit & RealityKit · Git & GitHub</p></div>
-        <div><span class="mono">Design & Collaboration</span><p>Figma · Sketch · Jira · Xcode · Notion</p></div>
-        <div><span class="mono">Ways of Working</span><p>Agile · Scrum · User Testing · Progress Tracking · Task Breakdown · Team Coordination</p></div>
+        <div>
+          <span class="skill-label">Project Management</span>
+          <p>Project Coordination · Sprint Planning · Scope &amp; Risk · Requirements Gathering · User Research · Stakeholder Pitching</p>
+        </div>
+        <div>
+          <span class="skill-label">Engineering</span>
+          <p>Swift &amp; SwiftUI · iOS &amp; macOS · PencilKit &amp; HealthKit · ARKit &amp; RealityKit · Firebase &amp; SQLite · Git &amp; GitHub</p>
+        </div>
+        <div>
+          <span class="skill-label">Interpersonal</span>
+          <p>Team Alignment · Active Listening · Conflict Resolution · Design QA · Clear Writing · Workshop Facilitation</p>
+        </div>
+        <div>
+          <span class="skill-label">Tools &amp; Workflow</span>
+          <p>Agile &amp; Scrum · Xcode · Figma · Sketch · Jira · Notion · Usability Testing</p>
+        </div>
       </div>
     </section>
 
-    <section class="contact section" id="contact">
-      <div class="contact-orbit" aria-hidden="true"></div>
-      <div class="section-heading reveal">
-        <h2>Let's connect</h2>
-      </div>
-      <div class="contact-copy reveal">
-        <h3>Let's build<br><em>something useful.</em></h3>
-        <p>Have a product idea, a team to build with, or an opportunity to collaborate?<br>I'd love to hear about it.</p>
-        <a class="contact-link" href="mailto:aurajatra9@gmail.com"><span>aurajatra9@gmail.com</span><b>↗</b></a>
-        <div class="contact-details mono"><span>+62 887-0645-7553</span><span>Jakarta, Indonesia</span></div>
+    <section class="contact section" id="contact" aria-labelledby="contact-heading">
+      <div class="contact-grid reveal">
+        <div class="contact-lead">
+          <h2 id="contact-heading">Want to work<br><em>together?</em></h2>
+          <p>Open to Project Management, Technical PM, or iOS &amp; macOS Developer roles. Reach out anytime.</p>
+        </div>
+
+        <div class="contact-panel">
+          <span class="contact-panel-label">Contact me</span>
+          <div class="contact-email-box">
+            <a class="contact-email-link" href="mailto:aurajatra9@gmail.com">
+              <span>aurajatra9@gmail.com</span>
+              <b>↗</b>
+            </a>
+            <button class="copy-email-btn" type="button" id="copy-email-btn" data-email="aurajatra9@gmail.com">
+              Copy email
+            </button>
+          </div>
+
+          <div class="contact-info-grid">
+            <div class="contact-info-item">
+              <span>Phone</span>
+              <strong>+62 887-0645-7553</strong>
+            </div>
+            <a class="contact-info-item" href="https://github.com/aurajtr" target="_blank" rel="noopener noreferrer">
+              <span>GitHub</span>
+              <strong>github.com/aurajtr ↗</strong>
+            </a>
+            <div class="contact-info-item">
+              <span>Location</span>
+              <strong>Jakarta, Indonesia</strong>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
   <footer>
     <a class="brand" href="#top">AURA<span>.</span></a>
-    <p class="mono">Project Management · Technical Background</p>
-    <p class="mono">© 2026</p>
+    <p>Project Manager · iOS &amp; macOS Developer</p>
+    <p>© 2026 Aura Jatra</p>
   </footer>
 
   <dialog class="project-modal" id="project-modal" aria-labelledby="modal-title">
-    <button class="modal-close" type="button" aria-label="Close project details">×</button>
+    <button class="modal-close" type="button" aria-label="Close project details">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <path d="M3 3L13 13M13 3L3 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
     <div class="modal-content">
-      <div class="modal-meta mono"><span id="modal-number"></span><span id="modal-role"></span></div>
+      <div class="modal-meta"><span id="modal-number"></span><span id="modal-role"></span></div>
       <h2 id="modal-title"></h2>
       <div class="modal-grid">
         <div class="modal-description">
@@ -170,7 +286,7 @@
         <label class="image-placeholder modal-placeholder" for="modal-upload">
           <input id="modal-upload" type="file" accept="image/*">
           <span class="placeholder-icon" aria-hidden="true">+</span>
-          <span class="placeholder-label mono">ADD PROJECT IMAGE</span>
+          <span class="placeholder-label">Add project image</span>
           <img class="preview-image" alt="Project image preview">
         </label>
       </div>
