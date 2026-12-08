@@ -435,7 +435,6 @@ navItems.forEach(link => {
 // Project Modal
 const modal = document.querySelector("#project-modal");
 const modalTitle = document.querySelector("#modal-title");
-const modalNumber = document.querySelector("#modal-number");
 const modalRole = document.querySelector("#modal-role");
 const modalOverview = document.querySelector("#modal-overview");
 const modalDetails = document.querySelector("#modal-details");
@@ -463,7 +462,6 @@ function openProject(index) {
 
   currentModalProjectNumber = project.number;
   modalTitle.textContent = project.name;
-  modalNumber.textContent = `PROJECT ${project.number}`;
   modalRole.textContent = project.role;
   modalOverview.textContent = `${project.description} ${project.outcome}`;
   modalDetails.innerHTML = `
