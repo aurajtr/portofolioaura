@@ -481,7 +481,7 @@ input {
 /* Sections */
 .section {
   border-top: 1px solid var(--line);
-  padding: 72px 5vw 88px;
+  padding: 64px 5vw 72px;
 }
 
 .section-heading {
@@ -489,7 +489,7 @@ input {
   align-items: flex-end;
   justify-content: space-between;
   gap: 24px;
-  margin-bottom: 48px;
+  margin-bottom: 36px;
 }
 
 .section-heading h2 {
@@ -1692,18 +1692,19 @@ footer p:last-child {
 
 .modal-meta {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-start;
+  align-items: center;
   font-size: 12px;
   font-weight: 700;
-  padding-right: 64px;
+  padding-right: 56px;
   color: var(--deep-rose);
 }
 
 .modal-content h2 {
-  margin: 16px 0 24px;
-  font-size: clamp(36px, 5vw, 60px);
+  margin: 10px 0 20px;
+  font-size: clamp(32px, 4.5vw, 54px);
   font-weight: 800;
-  line-height: 1.02;
+  line-height: 1.04;
   letter-spacing: -.03em;
 }
 
@@ -1711,7 +1712,7 @@ footer p:last-child {
   display: grid;
   grid-template-columns: 44% 56%;
   gap: 32px;
-  align-items: center;
+  align-items: start;
 }
 
 .modal-description p {
@@ -2032,11 +2033,20 @@ footer p:last-child {
   }
 
   .section {
-    padding: 44px 20px 56px;
+    padding: 40px 20px 48px;
   }
 
   .section-heading {
-    margin-bottom: 28px;
+    margin-bottom: 24px;
+  }
+
+  .project-list,
+  .project-grid,
+  .strengths-grid,
+  .experience-grid,
+  .education-grid,
+  .toolkit-grid {
+    gap: 16px;
   }
 
   .filter-group {
