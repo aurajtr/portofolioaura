@@ -5,6 +5,8 @@ const projects = [
     role: "iPadOS Developer · Product & Team Coordination",
     category: "ios",
     image: "assets/coudle.png",
+    link: "https://coudleapp.vercel.app",
+    linkLabel: "Visit Website ↗",
     description:
       "Long-distance couples often fall into the same video-call routine, making virtual dates feel repetitive over time.",
     detail:
@@ -25,6 +27,8 @@ const projects = [
     role: "Frontend Developer · User Research",
     category: "ios",
     image: "assets/habisin-web.png",
+    link: "https://apps.apple.com/id/app/habisin/id6805278415",
+    linkLabel: "App Store ↗",
     description:
       "People living in boarding houses often buy groceries and forget what is in the fridge, when it expires, or what to cook before food spoils.",
     outcome:
@@ -79,6 +83,8 @@ const projects = [
     role: "Full-Stack Developer",
     category: "ios",
     image: "assets/emora-web.png",
+    link: "https://apps.apple.com/id/app/emora-daily/id6782856602",
+    linkLabel: "App Store ↗",
     description:
       "An iOS app built to support emotional reflection and mindful daily check-ins through a calm, approachable interface.",
     outcome:
@@ -235,7 +241,10 @@ function renderProjects(filter = "all") {
             <h3>${project.name}</h3>
             <p class="featured-description">${project.description}</p>
             <p class="featured-description">${project.detail}</p>
-            <button class="project-open" type="button">Explore project ↗</button>
+            <div class="featured-actions">
+              <button class="project-open" type="button">Explore project ↗</button>
+              ${project.link ? `<a class="project-ext-link" href="${project.link}" target="_blank" rel="noopener noreferrer">${project.linkLabel}</a>` : ""}
+            </div>
           </div>
           <div class="featured-image">
             ${renderProjectMedia(project, true)}
@@ -263,6 +272,7 @@ function renderProjects(filter = "all") {
               <h3>${project.name}</h3>
               <p>${project.description}</p>
               <div class="card-tags mono">${project.tags.map(tag => `<span>${tag}</span>`).join("")}</div>
+              ${project.link ? `<a class="card-ext-link" href="${project.link}" target="_blank" rel="noopener noreferrer">${project.linkLabel}</a>` : ""}
             </div>
           </div>
         </article>
@@ -470,6 +480,11 @@ function openProject(index) {
     <div><dt>Development approach</dt><dd>${project.approach}</dd></div>
   `;
   modalTags.innerHTML = project.tags.map(tag => `<span>${tag}</span>`).join("");
+  const existingModalLink = modalTags.parentElement.querySelector(".modal-ext-link");
+  if (existingModalLink) existingModalLink.remove();
+  if (project.link) {
+    modalTags.insertAdjacentHTML("afterend", `<a class="modal-ext-link" href="${project.link}" target="_blank" rel="noopener noreferrer">${project.linkLabel}</a>`);
+  }
 
   const modalMediaWrap = document.querySelector(".modal-grid");
   const existingMedia = modalMediaWrap.querySelector(".modal-static-media");
